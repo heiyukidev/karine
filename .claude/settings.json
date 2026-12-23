@@ -1,0 +1,30 @@
+{
+  "enabledPlugins": {
+    "pstack@cursor-plugins": true,
+    "mattpocock-skills@mattpocock": true,
+    "railway@railway-skills": true
+  },
+  "extraKnownMarketplaces": {
+    "cursor-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "cursor/plugins"
+      },
+      "autoUpdate": true
+    },
+    "mattpocock": {
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      },
+      "autoUpdate": true
+    },
+    "railway-skills": {
+      "source": {
+        "source": "github",
+        "repo": "railwayapp/railway-skills"
+      },
+      "autoUpdate": true
+    }
+  }
+}
