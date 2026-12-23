@@ -17,7 +17,8 @@
     "clean": "turbo run clean",
     "oxlint": "oxlint apps packages",
     "vitest": "vitest",
-    "vitest:run": "vitest run"
+    "vitest:run": "vitest run",
+    "lint:boundaries": "depcruise packages apps/front/src apps/mobile apps/convex/convex apps/back/src"
   },
   "devDependencies": {
     "@clerk/testing": "^1.14.9",

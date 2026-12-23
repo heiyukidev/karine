@@ -1,5 +1,5 @@
 // Run after building the workspace packages. No accounts or network required.
-const { getNextOccurrenceDueTime } = require('../packages/recurrence/dist/cjs/index.js')
+const { getNextOccurrenceDueTime } = require('../packages/recurrence')
 
 const hour = (value) => Date.UTC(2026, 0, 10, value)
 const next = getNextOccurrenceDueTime({

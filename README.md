@@ -43,8 +43,8 @@ pnpm --dir apps/back run build
 
 Use disposable development accounts and synthetic data. Deployment workflows, signing credentials, hosted data and the marketing site are excluded. The original hosts use reserved `.invalid` placeholders and Expo updates are disabled.
 
-1. Configure your own Clerk development application with a Convex JWT template. Set `CLERK_FRONTEND_API_URL` in your own Convex environment to the Clerk issuer URL. See [authentication](apps/convex/convex/auth.config.ts) and [seed data](apps/convex/convex/seed.ts).
-2. In [back](apps/back/.env.example), [front](apps/front/.env.example) and [mobile](apps/mobile/.env.example), copy the example to the local environment file supported by the respective tool. Use your own API and Convex URLs. Keep secret keys on the server.
+1. Configure your own Clerk development application with a Convex JWT template. Set `CLERK_FRONTEND_API_URL` in your own Convex environment to the Clerk issuer URL. In Clerk, send `user.deleted` events to your Convex site at `/clerk/webhook`. Set `CLERK_WEBHOOK_SECRET` on Convex to the webhook signing secret. See [authentication](apps/convex/convex/auth.config.ts) and [seed data](apps/convex/convex/seed.ts).
+2. In [back](apps/back/.env.example), [front](apps/front/.env.example) and [mobile](apps/mobile/.env.example), copy each example to `.env.local` in the same directory. Set `CONVEX_DEPLOY_KEY` only in `apps/back/.env.local` using a key for your development deployment. Use your own API and Convex URLs. Keep secret keys on the server.
 3. Start the relevant development processes with `pnpm --dir apps/convex dev`, `pnpm --dir apps/back dev`, `pnpm --dir apps/front dev` and `pnpm --dir apps/mobile start`.
 
 Google Calendar, email, push notifications, app links and MCP require separate provider configuration. Review the placeholder domains and provider settings before enabling them. Signed-in flows and mobile distribution have not been verified against fresh services. Review dependencies and privacy requirements before any deployment.
