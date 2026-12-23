@@ -1,6 +1,6 @@
 # Mobile
 
-Mobile client language and chrome. Shared product terms live in Backend. Notification tokens live in Convex. Product analytics contract lives in Frontend.
+Mobile client language and chrome. Shared product terms live in [Backend](../back/GLOSSARY.md). Notification tokens live in [Convex](../convex/GLOSSARY.md). Product analytics contract lives in [Frontend](../front/GLOSSARY.md).
 
 ## Language
 

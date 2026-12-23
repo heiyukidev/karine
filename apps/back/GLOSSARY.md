@@ -109,7 +109,7 @@ A Series with no non-archived member left. Archive of the current open slot peel
 _Avoid_: Listing a Series as Archived when only one Occurrence was archived and a live member remains.
 
 **Tracking Interval**:
-A half-open time range on a Karine-owned Series during which uncompleted closed slots count as **Missed Occurrences**. First attach opens `attachTime, ∞)`. Pausing a Series sets **Tracking End**; Re-enable opens a new interval. Uncompleted slots outside all intervals are not misses.
+A half-open time range on a Karine-owned Series during which uncompleted closed slots count as **Missed Occurrences**. First attach opens `[attachTime, ∞)`. Pausing a Series sets **Tracking End**; Re-enable opens a new interval. Uncompleted slots outside all intervals are not misses.
 _Avoid_: A lone Series-wide Tracking Start that cannot express pause gaps; backfilling a guilt month before a new interval.
 
 **Tracking Start**:
@@ -190,7 +190,7 @@ _Avoid_: Using Habit Done to complete a Series slot; a Habits-named Complete mut
 ### Review
 
 **Review**:
-A card-by-card pass over things that need a decision, in one of three **Review kinds**. Every Review is reachable at any time; the user’s clock only decides which kind is **in season** (emphasized, sorted first, badged). Collections are excluded. Locked by [ADR-0032.
+A card-by-card pass over things that need a decision, in one of three **Review kinds**. Every Review is reachable at any time; the user’s clock only decides which kind is **in season** (emphasized, sorted first, badged). Collections are excluded. Locked by ADR-0032.
 _Avoid_: Hiding a Review outside its time; three bespoke triage flows; a Habit card outside the Weekly review.
 
 **Review kind**:
@@ -353,7 +353,7 @@ _Avoid_: Exposing members or org; a Dashboard public link; requiring each Task t
 - **Recurrence** remains on Task for repeating work that is not a Habit, including new creates after the peel (ADR-0029)
 - **Create shape**: Capture / Raycast / MCP stay Task-shaped; Notify creates Task Reminders (ADR-0030)
 - **MCP** lives on Convex, not on this HTTP app
-- Product analytics contract lives in Frontend
+- Product analytics contract lives in [Frontend](../front/GLOSSARY.md)
 
 ## Example dialogue
 
@@ -419,4 +419,4 @@ _Avoid_: Exposing members or org; a Dashboard public link; requiring each Task t
 
 ## Flagged ambiguities
 
-- Tag archive/delete vs task `tagIds` (keep and show archived vs scrub) — deferred; see Frontend.
+- Tag archive/delete vs task `tagIds` (keep and show archived vs scrub) — deferred; see [Frontend](../front/GLOSSARY.md).

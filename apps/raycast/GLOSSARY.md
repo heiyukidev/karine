@@ -2,7 +2,7 @@
 
 Mac launcher extension for fast Karine capture from the keyboard. Not a full client — a thin input surface into the same Task model as web and mobile. v1 is local/personal (Import Extension from `apps/raycast`); not published to the Raycast Store.
 
-Shared Task, Inbox, and Capture NLP terms live in Backend. MCP lives in Convex.
+Shared Task, Inbox, and Capture NLP terms live in [Backend](../back/GLOSSARY.md). MCP lives in [Convex](../convex/GLOSSARY.md).
 
 ## Language
 
@@ -17,8 +17,8 @@ Quick capture by typing the title in the Raycast bar and submitting.
 Quick capture via a small form. Title-only in v1.
 
 **Clerk OAuth**:
-Raycast Sign in uses Clerk OAuth (PKCE) and calls MCP `create_task` with the access token. An optional MCP base URL set your own endpoint `https://actions.karine.invalid/mcp`. Expired or revoked sessions prompt Sign in — not “Invalid API key”.
-_Avoid_: Calling this a password; pasting a `kar_…` API key; pasting a Convex deploy key; requiring a non-default URL for normal use; telling the user the API key is invalid.
+Raycast Sign in uses Clerk OAuth (PKCE) and calls MCP `create_task` with the access token. Set the MCP base URL to your own endpoint. Expired or revoked sessions prompt Sign in — not “Invalid API key”.
+_Avoid_: Calling this a password; pasting a `kar_…` API key; pasting a Convex deploy key; telling the user the API key is invalid.
 
 ## Relationships
 

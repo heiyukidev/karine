@@ -1,6 +1,6 @@
 # Convex
 
-Convex-native product language for the Karine deployment — writes, Interaction, attachments, and MCP. Shared Task, Recurrence, and sharing terms live in Backend. Layout, commands, and env live in README.md.
+Convex-native product language for the Karine deployment — writes, Interaction, attachments, and MCP. Shared Task, Recurrence, and sharing terms live in [Backend](../back/GLOSSARY.md). Layout, commands, and env live in [the setup guide](../../README.md#running-the-clients).
 
 ## Language
 
@@ -135,8 +135,8 @@ _Avoid_: A second MCP tool implementation on the HTTP app; Express as a long-ter
 - **Tag write** owns Tag create / update / archive / delete; `tags.ts` stays identity adapters; Public MCP tag writes go through `executeTaskTool` onto those inners
 - **Contact write** owns invite / resend / cancel / accept / refuse / remove; `contacts.ts` stays identity adapters; Task membership and Contact List share import `assertAcceptedContactForShare` from `lib/contactAssert.ts`
 - **Public MCP** tools run through one executor (`executeTaskTool`); the catalog does not omit Task write / Series / Catch Up / share / tag / List / attachment args
-- Product analytics contract lives in Frontend; this app emits authoritative domain events
-- Peel, materialize, detach, split, Restore, Pause live in Backend
+- Product analytics contract lives in [Frontend](../front/GLOSSARY.md); this app emits authoritative domain events
+- Peel, materialize, detach, split, Restore, Pause live in [Backend](../back/GLOSSARY.md)
 
 ## Example dialogue
 

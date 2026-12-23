@@ -1,6 +1,6 @@
 # Frontend
 
-Web client language and chrome. Shared product terms live in Backend. MCP lives in Convex. This file also owns the product analytics contract for all surfaces.
+Web client language and chrome. Shared product terms live in [Backend](../back/GLOSSARY.md). MCP lives in [Convex](../convex/GLOSSARY.md). This file also owns the product analytics contract for all surfaces.
 
 ## Language
 
@@ -46,7 +46,7 @@ The shared full-bleed overlay for a shown user-content image — one chrome, web
 _Avoid_: Preview for the overlay; lightbox; fullscreen viewer; in-surface image viewer; photo viewer; gallery or filmstrip as a named overlay; wrapping; mixing markdown-rendered images with attachments; OS-switched Close; hiding Close with the chrome; an inset dialog frame; Save/Share on markdown-rendered images; following a markdown image’s href from the tap; reassembling Save/Share gates or invoker restore in the overlay.
 
 **Markdown-rendered image**:
-An image that appears because markdown `!alt` was rendered in a body — the web Task description — not a Task attachment. Tap opens **Image viewer**, including when wrapped in a markdown link (`![alt](href)`); the href is not followed from that tap. Text links still navigate. When that body has more than one markdown-rendered image, **Image viewer** pages those in on-screen order — not mixed with attachments.
+An image that appears because markdown `![alt](url)` was rendered in a body — the web Task description — not a Task attachment. Tap opens **Image viewer**, including when wrapped in a markdown link (`[![alt](src)](href)`); the href is not followed from that tap. Text links still navigate. When that body has more than one markdown-rendered image, **Image viewer** pages those in on-screen order — not mixed with attachments.
 _Avoid_: Calling these attachments, Preview, or a second overlay; treating a wrapped markdown-rendered image as a link; paging them with the Task’s attachments.
 
 ### Task images
@@ -78,7 +78,7 @@ _Avoid_: Client capture for this action; exporting when the mutation failed; exp
 ### Task lists
 
 **Due date list buckets**:
-Canonical bucketing for by-due-date sections on web and mobile. Overdue is before local start of today; today is start of today, start of tomorrow). Section titles are the shared bucket labels. v1: flush section headers (no card fill or border) only where bucketed lists already exist; flat date-window screens (e.g. web Next 7 days) stay flat. Web Today uses the same today-bucket preset as mobile. Local start of day and local month bounds live on `@karine/datetime`. Date context, overdue, and due summary live on `@karine/task-logic/pipeline`; priority paint lives on `@karine/task-logic/pipeline`; buckets stay on `@karine/task-logic/pipeline`.
+Canonical bucketing for by-due-date sections on web and mobile. Overdue is before local start of today; today is [start of today, start of tomorrow). Section titles are the shared bucket labels. v1: flush section headers (no card fill or border) only where bucketed lists already exist; flat date-window screens (e.g. web Next 7 days) stay flat. Web Today uses the same today-bucket preset as mobile. Local start of day and local month bounds live on `@karine/datetime`. Date context, overdue, and due summary live on `@karine/task-logic/pipeline`; priority paint lives on `@karine/task-logic/pipeline`; buckets stay on `@karine/task-logic/pipeline`.
 _Avoid_: Reimplementing parallel date splits in the web app; turning intentionally flat lists into buckets in v1.
 
 **Task list surface**:
@@ -98,7 +98,7 @@ The catalog of planning rows (Shared Inbox, Today, Next 7 days) plus Vue route n
 _Avoid_: Re-switching planning rows on route name after the catalog already carries a route.
 
 **Review section (web)**:
-A Tasks-sidebar section listing all three **Review kinds** (Start the day, Close out, Weekly review) with card counts, always visible. The in-season kind is marked and sorted first. Each opens a keyboard-first card stack on the shared stack session. Backend [ADR-0032.
+A Tasks-sidebar section listing all three **Review kinds** (Start the day, Close out, Weekly review) with card counts, always visible. The in-season kind is marked and sorted first. Each opens a keyboard-first card stack on the shared stack session. Backend ADR-0032.
 _Avoid_: Hiding a Review outside its time; Review prompts on Home; Catch Up as a label.
 
 **Manage catalog save (web)**:
@@ -285,7 +285,7 @@ _Avoid_: Hand-writing token values in `index.css` or a component; a second web-o
 > **Dev:** “Save from the task-edit crop?”
 > **Product:** “Open **Image viewer**. Save lives there. X on the crop still removes.”
 
-> **Dev:** “Tap `!cat` in the Task description — edit, or a new tab?”
+> **Dev:** “Tap `![cat](url)` in the Task description — edit, or a new tab?”
 > **Product:** “**Image viewer**. The description stays the editor. Links still navigate.”
 
 > **Dev:** “Save from that Image viewer?”
