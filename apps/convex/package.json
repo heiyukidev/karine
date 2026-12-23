@@ -1,0 +1,42 @@
+{
+  "name": "@karine/convex-app",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "convex dev",
+    "lint": "cd ../.. && oxlint apps/convex/convex",
+    "format": "pnpm -w exec oxfmt apps/convex",
+    "test": "node ../../scripts/vitest-run.cjs",
+    "test:smoke": "node ../../scripts/vitest-run.cjs convex/contacts.test.ts convex/lib/contactTokens.test.ts convex/lib/escapeHtml.test.ts convex/taskPublicLink.test.ts convex/listPublicLink.test.ts convex/listSharing.test.ts convex/tasks.interactions.test.ts",
+    "seed": "convex run seed:run"
+  },
+  "dependencies": {
+    "@convex-dev/expo-push-notifications": "^0.3.1",
+    "@karine/datetime": "workspace:*",
+    "@karine/logger": "workspace:*",
+    "@karine/recurrence": "workspace:*",
+    "@karine/task-logic": "workspace:*",
+    "@karine/types": "workspace:*",
+    "convex": "^1.32.0",
+    "convex-helpers": "^0.1.115",
+    "effect": "^4.1.2",
+    "jose": "^5.10.0",
+    "lodash": "^4.17.21",
+    "luxon": "^3.5.0",
+    "svix": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@edge-runtime/vm": "^5.0.0",
+    "@types/lodash": "^4.17.16",
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^24.0.0",
+    "convex-test": "^0.0.51",
+    "typescript": "~5.9.2",
+    "vitest": "^4.1.6"
+  },
+  "engines": {
+    "node": "24.18.0"
+  }
+}

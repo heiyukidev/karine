@@ -1,0 +1,418 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Token variables (`--bg-app`, `--radius-md`, …) are emitted into @layer base by the
+   @karine/design-tokens Tailwind plugin in tailwind.config.ts. */
+
+/* Native controls (time picker, select menus, scrollbars) draw in the theme the user picked in Settings. */
+html {
+  color-scheme: light;
+  letter-spacing: -0.005em;
+  @apply text-primary;
+  @apply bg-app;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+@media screen and (orientation: portrait) {
+  #app {
+    padding-top: env(safe-area-inset-top);
+  }
+}
+
+@media screen and (orientation: landscape) {
+  #app {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-left);
+  }
+
+  .v-sidebar-menu {
+    margin-left: env(safe-area-inset-left);
+  }
+}
+
+hr {
+  border-top-width: 2px;
+}
+
+.codex-editor {
+  @apply border;
+  @apply rounded-lg;
+  @apply px-8;
+  @apply py-4;
+  @apply container;
+  @apply m-auto;
+}
+
+h1.ce-header {
+  @apply text-5xl;
+}
+
+h2.ce-header {
+  @apply text-4xl;
+}
+
+h3.ce-header {
+  @apply text-3xl;
+}
+
+h4.ce-header {
+  @apply text-2xl;
+}
+
+h5.ce-header {
+  @apply text-xl;
+}
+
+h6.ce-header {
+  @apply text-lg;
+}
+
+.ce-block__content,
+.ce-toolbar__content {
+  max-width: 100%;
+}
+
+.multiselect-tag-remove {
+  padding: initial;
+}
+
+.border-top {
+  border-top: 1px solid rgb(var(--border)) !important;
+}
+
+.border-bottom {
+  border-bottom: 1px solid rgb(var(--border)) !important;
+}
+
+.border-left {
+  border-left: 1px solid rgb(var(--border)) !important;
+}
+
+.border-right {
+  border-right: 1px solid rgb(var(--border)) !important;
+}
+
+.footer {
+  position: sticky;
+  height: 70px;
+  top: calc(100vh - 70px);
+}
+
+/* tabs */
+.tabs {
+  @apply flex;
+  @apply flex-wrap;
+  @apply w-full;
+}
+
+.tabs .tab {
+  @apply flex-1;
+  @apply text-center;
+  @apply py-2;
+  @apply m-4;
+  @apply border-b;
+}
+
+.tabs .tab:first-of-type {
+  @apply ml-0;
+}
+
+.tabs .tab:last-of-type {
+  @apply mr-0;
+}
+
+.tabs .tab.is-active {
+  @apply text-accent;
+}
+
+button.bg-accent,
+a.bg-accent,
+button.hover\:bg-accent:hover,
+a.hover\:bg-accent:hover {
+  color: rgb(var(--on-accent));
+}
+
+/* inputs */
+
+select,
+textarea,
+.multiselect,
+.codex-editor,
+.dp__input,
+input:not([type='checkbox']):not([type='radio']):not(.field-control) {
+  @apply rounded-md;
+  @apply px-2;
+  @apply w-full;
+  @apply bg-hover;
+  @apply outline-none;
+}
+
+select,
+.multiselect,
+.dp__input,
+input:not([type='checkbox']):not([type='radio']):not(.field-control) {
+  @apply h-11;
+}
+
+select {
+  @apply text-base;
+}
+
+input:not(.field-control) {
+  line-height: 18px !important;
+  padding-top: 12px !important;
+  padding-bottom: 12px !important;
+}
+
+/* Prevent iOS Safari auto-zoom on focused form controls */
+@media (hover: none) and (pointer: coarse) {
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+
+  /* Unified mobile press feedback for interactive targets */
+  :where(button, a, [role='button'], .cursor-pointer):not(.no-press-feedback) {
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      transform 120ms ease,
+      filter 120ms ease,
+      background-color 120ms ease,
+      color 120ms ease;
+  }
+
+  :where(button, a, [role='button'], .cursor-pointer):not(.no-press-feedback):active {
+    transform: scale(0.98);
+    filter: brightness(0.96);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Editor.JS */
+.codex-editor {
+  @apply bg-hover;
+  border-width: 0px;
+}
+
+.codex-editor .ce-block--selected .ce-block__content,
+.codex-editor .ce-inline-toolbar,
+.codex-editor .codex-editor--narrow,
+.codex-editor .ce-conversion-toolbar,
+.codex-editor .ce-settings,
+.codex-editor .ce-settings__button,
+.codex-editor .ce-toolbar__settings-btn,
+.codex-editor .cdx-button,
+.codex-editor .ce-popover,
+.codex-editor .ce-toolbar__plus:hover {
+  @apply bg-overlay;
+  color: inherit;
+}
+
+.codex-editor .ce-inline-tool,
+.codex-editor .ce-conversion-toolbar__label,
+.codex-editor .ce-toolbox__button,
+.codex-editor .cdx-settings-button,
+.codex-editor .ce-toolbar__plus {
+  color: inherit;
+}
+
+.codex-editor ::selection,
+.codex-editor .ce-toolbox {
+  @apply bg-active;
+}
+
+.codex-editor .cdx-settings-button:hover,
+.codex-editor .ce-settings__button:hover,
+.codex-editor .ce-toolbox__button--active,
+.codex-editor .ce-toolbox__button:hover,
+.codex-editor .cdx-button:hover,
+.codex-editor .ce-inline-toolbar__dropdown:hover,
+.codex-editor .ce-inline-tool:hover,
+.codex-editor .ce-popover__item:hover,
+.codex-editor .ce-toolbar__settings-btn:hover {
+  @apply bg-active;
+  color: inherit;
+}
+
+.codex-editor .cdx-notify--error {
+  background: rgb(var(--danger)) !important;
+}
+
+.codex-editor .cdx-notify__cross::after,
+.codex-editor .cdx-notify__cross::before {
+  background: rgb(var(--on-accent));
+}
+
+/* mutliSelect */
+.multiselect {
+  @apply bg-hover;
+  @apply text-primary;
+  border-width: 0px;
+}
+
+.multiselect .multiselect-dropdown {
+  @apply bg-overlay;
+}
+
+.multiselect .multiselect-dropdown .multiselect-option.is-selected {
+  @apply bg-selected;
+}
+
+.multiselect .multiselect-tags-search {
+  @apply bg-hover;
+}
+
+/* datepicker */
+.dp__theme_dark,
+.dp__theme_light {
+  --dp-background-color: rgb(var(--bg-overlay));
+  --dp-text-color: rgb(var(--text));
+  --dp-hover-color: rgb(var(--surface-selected));
+  --dp-hover-text-color: rgb(var(--text));
+  --dp-hover-icon-color: rgb(var(--text-secondary));
+  --dp-primary-color: rgb(var(--accent));
+  --dp-primary-text-color: rgb(var(--on-accent));
+  --dp-secondary-color: rgb(var(--text-tertiary));
+  --dp-border-color: rgb(var(--border));
+  --dp-menu-border-color: rgb(var(--border));
+  --dp-border-color-hover: rgb(var(--text-tertiary));
+  --dp-disabled-color: rgb(var(--text-disabled));
+  --dp-scroll-bar-background: rgb(var(--bg-overlay));
+  --dp-scroll-bar-color: rgb(var(--surface-selected));
+  --dp-success-color: rgb(var(--success));
+  --dp-success-color-disabled: rgb(var(--success) / 0.5);
+  --dp-icon-color: rgb(var(--text-tertiary));
+  --dp-danger-color: rgb(var(--danger));
+  --dp-highlight-color: rgb(var(--accent) / 0.2);
+}
+
+.dp__action_row {
+  display: flex;
+}
+
+.dp__selection_preview {
+  display: none;
+  flex-shrink: 1;
+}
+
+.dp__action_buttons {
+  display: flex;
+  flex-grow: 1;
+}
+
+.dp__action {
+  flex-grow: 1;
+  color: rgb(var(--text));
+  text-align: center;
+}
+
+.dp__action.dp__select {
+  @apply text-accent;
+}
+
+.dp__input_icon_pad {
+  padding-left: 35px;
+}
+
+.dp__clear_icon {
+  right: 20px !important;
+}
+
+/* Shared markdown prose (task description, public Task and List pages) */
+.markdown-prose p {
+  margin-bottom: 0.75rem;
+  line-height: 1.75;
+}
+.markdown-prose p:last-child {
+  margin-bottom: 0;
+}
+.markdown-prose a {
+  color: rgb(var(--accent-text));
+  text-decoration: underline;
+}
+.markdown-prose pre {
+  background: rgb(var(--surface-hover));
+  border: 1px solid rgb(var(--border));
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  overflow-x: auto;
+}
+.markdown-prose code {
+  background: rgb(var(--text-tertiary) / 0.2);
+  padding: 0.15rem 0.35rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+}
+.markdown-prose ul,
+.markdown-prose ol {
+  margin-bottom: 0.75rem;
+  padding-left: 1.25rem;
+}
+.markdown-prose ul {
+  list-style-type: disc;
+}
+.markdown-prose ol {
+  list-style-type: decimal;
+}
+.markdown-prose img {
+  @apply h-auto max-w-full rounded-md;
+}
+.markdown-prose h1 {
+  @apply mb-2 text-xl font-semibold leading-snug text-primary;
+}
+.markdown-prose h2,
+.markdown-prose h3 {
+  @apply mb-2 text-base font-semibold leading-normal text-primary;
+}
+.markdown-prose blockquote {
+  @apply mb-3 pl-3 text-secondary;
+  border-left: 1px solid rgb(var(--border));
+}
+
+.task-description-editor .tiptap {
+  caret-color: rgb(var(--accent));
+  outline: none;
+  padding: 0;
+}
+.task-description-editor .tiptap p.is-editor-empty:first-child::before,
+.task-description-editor .tiptap p.is-empty:first-child::before {
+  color: rgb(var(--text-tertiary));
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+.task-description-editor .tiptap ::selection {
+  background: rgb(var(--accent) / 0.28);
+}
+
+/*
+ * The drawer scroll lock sets body { pointer-events: none }. Clerk portals the
+ * account menu and the profile modal onto body and does not opt back in, so a
+ * tap on "Manage account" hits the nav row underneath (Next 7 days).
+ */
+.cl-userButtonPopoverRootBox,
+.cl-userButtonPopoverCard,
+.cl-userButtonPopoverMain,
+.cl-userButtonPopoverActions,
+.cl-userButtonPopoverActionButton,
+.cl-modalBackdrop,
+.cl-modalContent {
+  pointer-events: auto;
+  z-index: var(--z-modal);
+}

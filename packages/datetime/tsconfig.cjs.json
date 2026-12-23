@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist/cjs",
+    "declaration": true,
+    "declarationDir": "dist",
+    "declarationMap": true,
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "noEmit": false
+  },
+  "include": ["*.ts", "lib/**/*.ts"],
+  "exclude": ["*.test.ts", "tests/**", "vitest.config.ts"]
+}

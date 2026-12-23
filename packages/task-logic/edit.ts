@@ -1,0 +1,45 @@
+export {
+  deriveShareStateQueryStatus,
+  resolveShareStateQueryView,
+  isGoogleLockedTask,
+  type ShareStateQueryStatus,
+  type TaskEditShareRole,
+  type TaskEditShareState,
+  type TaskEditChromeRenderPlan,
+  type TaskEditChromeRenderInput,
+  type TaskEditChromeRow,
+  type TaskEditChromeGroup,
+  type TaskEditChromeOverflowItem,
+  type TaskEditChromeFieldLock,
+} from './lib/taskEditChrome'
+export {
+  assembleTaskEditCta,
+  createTaskEditCta,
+  FUTURE_SLOT_NOTICE,
+  type DateLockedAlert,
+  type DestructiveScopeMutationArgs,
+  type TaskEditConfirm,
+  type TaskEditCta,
+  type TaskEditCtaFlags,
+  type TaskEditCtaInput,
+  type TaskEditCtaOpened,
+  type TaskEditCtaPorts,
+  type TaskEditCtaPresent,
+} from './lib/taskEditCta'
+export {
+  loadOpenedTask,
+  type OpenedTaskProjection,
+  type OpenedTaskProjectionRow,
+  type OpenedLoadedTask,
+} from './lib/openedTaskProjection'
+export {
+  createTaskEditPage,
+  type TaskEditPage,
+  type TaskEditPageAssembleArgs,
+  type TaskEditSession,
+  type TaskEditSessionAssembleInput,
+  type TaskEditSessionLoaded,
+  type TaskEditSessionPorts,
+  type TaskEditSessionShareQuery,
+  type TaskEditSessionView,
+} from './lib/taskEditSession'

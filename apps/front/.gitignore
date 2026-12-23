@@ -1,0 +1,52 @@
+# Specifies intentionally untracked files to ignore when using Git
+# http:git-scm.comdocsgitignore
+
+# local env files
+.env
+.env.local
+.env.*.local
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-project
+*.sublime-workspace
+
+# Log files
+*.log
+log.txt
+
+# Apps
+android
+ios
+
+# Temps files
+.tmp
+*.tmp
+*.tmp.*
+
+# Other
+*~
+*.sw[mnpcod]
+.DS_Store
+Thumbs.db
+UserInterfaceState.xcuserstate
+$RECYCLE.BIN
+.ionic
+.sass-cache
+.sourcemaps
+.versions
+.vscode
+coverage
+dist
+node_modules
+platforms
+plugins
+www
+
+local

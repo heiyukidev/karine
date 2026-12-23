@@ -1,0 +1,51 @@
+{
+  "name": "@karine/logger",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": "24.18.0"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./winston": {
+      "source": "./winston.ts",
+      "types": "./dist/winston.d.ts",
+      "require": "./dist/winston.js",
+      "import": "./dist/winston.js",
+      "default": "./dist/winston.js"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "winston": [
+        "dist/winston.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "winston": "^3.15.0"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.16",
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "lint": "cd ../.. && oxlint packages/logger",
+    "typecheck": "tsc --noEmit",
+    "prepare": "pnpm run build"
+  }
+}

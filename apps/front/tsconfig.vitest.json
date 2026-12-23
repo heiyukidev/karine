@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.app.json",
+  "include": ["env.d.ts", "src/**/*", "src/**/*.vue", "../convex/convex/**/*.ts"],
+  "compilerOptions": {
+    "composite": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.vitest.tsbuildinfo",
+    // Tests run on Node 20+, which has ES2024 (`String.prototype.isWellFormed`).
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+
+    "types": ["node", "jsdom"]
+  }
+}

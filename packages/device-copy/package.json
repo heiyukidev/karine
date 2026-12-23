@@ -1,0 +1,50 @@
+{
+  "name": "@karine/device-copy",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": "24.18.0"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "default": "./dist/esm/index.js"
+    },
+    "./testing": {
+      "source": "./testing.ts",
+      "types": "./dist/testing.d.ts",
+      "import": "./dist/esm/testing.js",
+      "require": "./dist/cjs/testing.js",
+      "default": "./dist/esm/testing.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@karine/task-logic": "workspace:*",
+    "@karine/types": "workspace:*",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/lodash": "^4.17.16",
+    "@types/node": "^24.0.0",
+    "better-sqlite3": "^13.0.3",
+    "typescript": "~5.9.2",
+    "vitest": "^4.1.6"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.cjs.json && tsc -p tsconfig.esm.json",
+    "prepare": "pnpm run build",
+    "lint": "cd ../.. && oxlint packages/device-copy",
+    "typecheck": "tsc --noEmit",
+    "test": "node ../../scripts/vitest-run.cjs"
+  }
+}

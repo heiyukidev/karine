@@ -1,0 +1,64 @@
+{
+  "name": "@karine/types",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": "24.18.0"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "default": "./dist/esm/index.js"
+    },
+    "./series": {
+      "source": "./series.ts",
+      "types": "./dist/series.d.ts",
+      "import": "./dist/esm/series.js",
+      "require": "./dist/cjs/series.js",
+      "default": "./dist/esm/series.js"
+    },
+    "./catch-up": {
+      "source": "./catch-up.ts",
+      "types": "./dist/catch-up.d.ts",
+      "import": "./dist/esm/catch-up.js",
+      "require": "./dist/cjs/catch-up.js",
+      "default": "./dist/esm/catch-up.js"
+    },
+    "./google-event": {
+      "source": "./google-event.ts",
+      "types": "./dist/google-event.d.ts",
+      "import": "./dist/esm/google-event.js",
+      "require": "./dist/cjs/google-event.js",
+      "default": "./dist/esm/google-event.js"
+    },
+    "./notification-action": {
+      "source": "./notification-action.ts",
+      "types": "./dist/notification-action.d.ts",
+      "import": "./dist/esm/notification-action.js",
+      "require": "./dist/cjs/notification-action.js",
+      "default": "./dist/esm/notification-action.js"
+    }
+  },
+  "dependencies": {
+    "@karine/datetime": "workspace:*",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.16",
+    "typescript": "~5.9.2",
+    "vitest": "^4.1.6"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.cjs.json && tsc -p tsconfig.esm.json",
+    "prepare": "pnpm run build",
+    "test": "node ../../scripts/vitest-run.cjs",
+    "lint": "cd ../.. && oxlint packages/types",
+    "typecheck": "tsc --noEmit"
+  }
+}

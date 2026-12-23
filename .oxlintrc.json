@@ -1,0 +1,56 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": [
+    "**/node_modules",
+    "**/dist",
+    "**/dist-ssr",
+    "**/coverage",
+    "**/.turbo",
+    "**/.expo",
+    "**/.next",
+    "**/build",
+    "**/android",
+    "**/ios",
+    "**/*.min.js",
+    "**/pnpm-lock.yaml",
+    "apps/convex/convex/_generated",
+    "vendor"
+  ],
+  "overrides": [
+    {
+      "files": [
+        "**/apps/back/src/**/*.test.ts",
+        "**/apps/front/src/**/*.test.ts",
+        "**/apps/convex/convex/**/*.test.ts",
+        "**/packages/**/*.test.ts"
+      ],
+      "rules": {
+        "vitest/expect-expect": "off",
+        "@typescript-eslint/no-explicit-any": "off",
+        "@typescript-eslint/no-require-imports": "off"
+      }
+    },
+    {
+      "files": ["**/apps/convex/convex/**/*.ts"],
+      "rules": {
+        "@typescript-eslint/no-require-imports": "off"
+      }
+    },
+    {
+      "files": ["**/apps/front/tailwind.config.ts", "**/apps/front/postcss.config.js", "**/apps/front/gql.plugin.ts"],
+      "rules": {
+        "@typescript-eslint/no-explicit-any": "off",
+        "@typescript-eslint/no-require-imports": "off",
+        "eslint/no-unused-vars": "off",
+        "@typescript-eslint/no-unused-vars": "off"
+      }
+    },
+    {
+      "files": ["**/apps/convex/convex/**/*.ts", "**/packages/*/convex/**/*.ts"],
+      "rules": {
+        "karine/no-clock-in-query": "error"
+      }
+    }
+  ],
+  "jsPlugins": ["./tools/oxlint/karine-plugin.mjs"]
+}

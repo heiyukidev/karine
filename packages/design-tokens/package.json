@@ -1,0 +1,51 @@
+{
+  "name": "@karine/design-tokens",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": "24.18.0"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "default": "./dist/esm/index.js"
+    },
+    "./css": {
+      "source": "./css.ts",
+      "types": "./dist/css.d.ts",
+      "import": "./dist/esm/css.js",
+      "require": "./dist/cjs/css.js",
+      "default": "./dist/esm/css.js"
+    },
+    "./tailwind": {
+      "source": "./tailwind.ts",
+      "types": "./dist/tailwind.d.ts",
+      "import": "./dist/esm/tailwind.js",
+      "require": "./dist/cjs/tailwind.js",
+      "default": "./dist/esm/tailwind.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.16",
+    "typescript": "~5.9.2",
+    "vitest": "^4.1.6"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.cjs.json && tsc -p tsconfig.esm.json",
+    "prepare": "pnpm run build",
+    "test": "node ../../scripts/vitest-run.cjs",
+    "lint": "cd ../.. && oxlint packages/design-tokens"
+  }
+}

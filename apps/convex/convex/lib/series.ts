@@ -1,0 +1,38 @@
+export {
+  loadSeries,
+  type SeriesContext,
+  resolveLiveHead,
+  pickRecurringSeriesHeadTasks,
+  resolveSeriesContext,
+  toConvexTracking,
+  trackingFromIntervals,
+  resolveTrackingForAttach,
+  resolveTrackingForSeries,
+  persistedTrackingConfig,
+  isTrackingEnabledForSeries,
+  isActiveSeriesHead,
+  isSeriesMemberEligibleForActiveOrEnded,
+  isArchivedHabitSeries,
+  isArchivedHabitTask,
+} from './seriesHead'
+export {
+  applyOccurrenceSlotWrite,
+  type OccurrenceSlotWriteAction,
+  type OccurrenceWriteTarget,
+  archiveSeries,
+  deleteSeries,
+  findUncompleteRow,
+  uncompleteSeriesOccurrence,
+  attachTrackingOnCreate,
+  pauseForUserInner,
+  reenableForUserInner,
+} from './seriesMutation'
+export {
+  normalizeRecurrence,
+  getNextOccurrenceTime,
+  toDomainRecurrenceWrite,
+  carryLeftoverExceptionDates,
+  isSlotSuppressedForRecurrence,
+  assertActiveRecurrenceHasDueTime,
+  shouldAssertActiveRecurrenceHasDueTimeOnUpdate,
+} from './recurrence'

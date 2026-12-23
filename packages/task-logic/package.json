@@ -1,0 +1,277 @@
+{
+  "name": "@karine/task-logic",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": "24.18.0"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "default": "./dist/esm/index.js"
+    },
+    "./persist": {
+      "source": "./persist.ts",
+      "types": "./dist/persist.d.ts",
+      "import": "./dist/esm/persist.js",
+      "require": "./dist/cjs/persist.js",
+      "default": "./dist/esm/persist.js"
+    },
+    "./edit": {
+      "source": "./edit.ts",
+      "types": "./dist/edit.d.ts",
+      "import": "./dist/esm/edit.js",
+      "require": "./dist/cjs/edit.js",
+      "default": "./dist/esm/edit.js"
+    },
+    "./pipeline": {
+      "source": "./pipeline.ts",
+      "types": "./dist/pipeline.d.ts",
+      "import": "./dist/esm/pipeline.js",
+      "require": "./dist/cjs/pipeline.js",
+      "default": "./dist/esm/pipeline.js"
+    },
+    "./web-list": {
+      "source": "./web-list.ts",
+      "types": "./dist/web-list.d.ts",
+      "import": "./dist/esm/web-list.js",
+      "require": "./dist/cjs/web-list.js",
+      "default": "./dist/esm/web-list.js"
+    },
+    "./capture": {
+      "source": "./capture.ts",
+      "types": "./dist/capture.d.ts",
+      "import": "./dist/esm/capture.js",
+      "require": "./dist/cjs/capture.js",
+      "default": "./dist/esm/capture.js"
+    },
+    "./composer": {
+      "source": "./composer.ts",
+      "types": "./dist/composer.d.ts",
+      "import": "./dist/esm/composer.js",
+      "require": "./dist/cjs/composer.js",
+      "default": "./dist/esm/composer.js"
+    },
+    "./tick-menu": {
+      "source": "./tick-menu.ts",
+      "types": "./dist/tick-menu.d.ts",
+      "import": "./dist/esm/tick-menu.js",
+      "require": "./dist/cjs/tick-menu.js",
+      "default": "./dist/esm/tick-menu.js"
+    },
+    "./habits-chrome": {
+      "source": "./habits-chrome.ts",
+      "types": "./dist/habits-chrome.d.ts",
+      "import": "./dist/esm/habits-chrome.js",
+      "require": "./dist/cjs/habits-chrome.js",
+      "default": "./dist/esm/habits-chrome.js"
+    },
+    "./habit": {
+      "source": "./habit.ts",
+      "types": "./dist/habit.d.ts",
+      "import": "./dist/esm/habit.js",
+      "require": "./dist/cjs/habit.js",
+      "default": "./dist/esm/habit.js"
+    },
+    "./series-peel": {
+      "source": "./series-peel.ts",
+      "types": "./dist/series-peel.d.ts",
+      "import": "./dist/esm/series-peel.js",
+      "require": "./dist/cjs/series-peel.js",
+      "default": "./dist/esm/series-peel.js"
+    },
+    "./reminder": {
+      "source": "./reminder.ts",
+      "types": "./dist/reminder.d.ts",
+      "import": "./dist/esm/reminder.js",
+      "require": "./dist/cjs/reminder.js",
+      "default": "./dist/esm/reminder.js"
+    },
+    "./share-chrome": {
+      "source": "./share-chrome.ts",
+      "types": "./dist/share-chrome.d.ts",
+      "import": "./dist/esm/share-chrome.js",
+      "require": "./dist/cjs/share-chrome.js",
+      "default": "./dist/esm/share-chrome.js"
+    },
+    "./contacts-chrome": {
+      "source": "./contacts-chrome.ts",
+      "types": "./dist/contacts-chrome.d.ts",
+      "import": "./dist/esm/contacts-chrome.js",
+      "require": "./dist/cjs/contacts-chrome.js",
+      "default": "./dist/esm/contacts-chrome.js"
+    },
+    "./place-chrome": {
+      "source": "./place-chrome.ts",
+      "types": "./dist/place-chrome.d.ts",
+      "import": "./dist/esm/place-chrome.js",
+      "require": "./dist/cjs/place-chrome.js",
+      "default": "./dist/esm/place-chrome.js"
+    },
+    "./image-export-chrome": {
+      "source": "./image-export-chrome.ts",
+      "types": "./dist/image-export-chrome.d.ts",
+      "import": "./dist/esm/image-export-chrome.js",
+      "require": "./dist/cjs/image-export-chrome.js",
+      "default": "./dist/esm/image-export-chrome.js"
+    },
+    "./attachments": {
+      "source": "./attachments.ts",
+      "types": "./dist/attachments.d.ts",
+      "import": "./dist/esm/attachments.js",
+      "require": "./dist/cjs/attachments.js",
+      "default": "./dist/esm/attachments.js"
+    },
+    "./convex-adapter": {
+      "source": "./convex-adapter.ts",
+      "types": "./dist/convex-adapter.d.ts",
+      "import": "./dist/esm/convex-adapter.js",
+      "require": "./dist/cjs/convex-adapter.js",
+      "default": "./dist/esm/convex-adapter.js"
+    },
+    "./title-tags": {
+      "source": "./title-tags.ts",
+      "types": "./dist/title-tags.d.ts",
+      "import": "./dist/esm/title-tags.js",
+      "require": "./dist/cjs/title-tags.js",
+      "default": "./dist/esm/title-tags.js"
+    },
+    "./image-viewer-chrome": {
+      "source": "./image-viewer-chrome.ts",
+      "types": "./dist/image-viewer-chrome.d.ts",
+      "import": "./dist/esm/image-viewer-chrome.js",
+      "require": "./dist/cjs/image-viewer-chrome.js",
+      "default": "./dist/esm/image-viewer-chrome.js"
+    },
+    "./inbox": {
+      "source": "./inbox.ts",
+      "types": "./dist/inbox.d.ts",
+      "import": "./dist/esm/inbox.js",
+      "require": "./dist/cjs/inbox.js",
+      "default": "./dist/esm/inbox.js"
+    },
+    "./tasks-drawer-chrome": {
+      "source": "./tasks-drawer-chrome.ts",
+      "types": "./dist/tasks-drawer-chrome.d.ts",
+      "import": "./dist/esm/tasks-drawer-chrome.js",
+      "require": "./dist/cjs/tasks-drawer-chrome.js",
+      "default": "./dist/esm/tasks-drawer-chrome.js"
+    },
+    "./tasks-frame": {
+      "source": "./tasks-frame.ts",
+      "types": "./dist/tasks-frame.d.ts",
+      "import": "./dist/esm/tasks-frame.js",
+      "require": "./dist/cjs/tasks-frame.js",
+      "default": "./dist/esm/tasks-frame.js"
+    },
+    "./manage-save-chrome": {
+      "source": "./manage-save-chrome.ts",
+      "types": "./dist/manage-save-chrome.d.ts",
+      "import": "./dist/esm/manage-save-chrome.js",
+      "require": "./dist/cjs/manage-save-chrome.js",
+      "default": "./dist/esm/manage-save-chrome.js"
+    },
+    "./catch-up-chrome": {
+      "source": "./catch-up-chrome.ts",
+      "types": "./dist/catch-up-chrome.d.ts",
+      "import": "./dist/esm/catch-up-chrome.js",
+      "require": "./dist/cjs/catch-up-chrome.js",
+      "default": "./dist/esm/catch-up-chrome.js"
+    },
+    "./catch-up-admission": {
+      "source": "./catch-up-admission.ts",
+      "types": "./dist/catch-up-admission.d.ts",
+      "import": "./dist/esm/catch-up-admission.js",
+      "require": "./dist/cjs/catch-up-admission.js",
+      "default": "./dist/esm/catch-up-admission.js"
+    },
+    "./reminder-chrome": {
+      "source": "./reminder-chrome.ts",
+      "types": "./dist/reminder-chrome.d.ts",
+      "import": "./dist/esm/reminder-chrome.js",
+      "require": "./dist/cjs/reminder-chrome.js",
+      "default": "./dist/esm/reminder-chrome.js"
+    },
+    "./list-kind": {
+      "source": "./list-kind.ts",
+      "types": "./dist/list-kind.d.ts",
+      "import": "./dist/esm/list-kind.js",
+      "require": "./dist/cjs/list-kind.js",
+      "default": "./dist/esm/list-kind.js"
+    },
+    "./review-season": {
+      "source": "./review-season.ts",
+      "types": "./dist/review-season.d.ts",
+      "import": "./dist/esm/review-season.js",
+      "require": "./dist/cjs/review-season.js",
+      "default": "./dist/esm/review-season.js"
+    },
+    "./review-card": {
+      "source": "./review-card.ts",
+      "types": "./dist/review-card.d.ts",
+      "import": "./dist/esm/review-card.js",
+      "require": "./dist/cjs/review-card.js",
+      "default": "./dist/esm/review-card.js"
+    },
+    "./weekly-review": {
+      "source": "./weekly-review.ts",
+      "types": "./dist/weekly-review.d.ts",
+      "import": "./dist/esm/weekly-review.js",
+      "require": "./dist/cjs/weekly-review.js",
+      "default": "./dist/esm/weekly-review.js"
+    },
+    "./next-up": {
+      "source": "./next-up.ts",
+      "types": "./dist/next-up.d.ts",
+      "import": "./dist/esm/next-up.js",
+      "require": "./dist/cjs/next-up.js",
+      "default": "./dist/esm/next-up.js"
+    },
+    "./writes": {
+      "source": "./writes.ts",
+      "types": "./dist/writes.d.ts",
+      "import": "./dist/esm/writes.js",
+      "require": "./dist/cjs/writes.js",
+      "default": "./dist/esm/writes.js"
+    },
+    "./receipt": {
+      "source": "./receipt.ts",
+      "types": "./dist/receipt.d.ts",
+      "import": "./dist/esm/receipt.js",
+      "require": "./dist/cjs/receipt.js",
+      "default": "./dist/esm/receipt.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@karine/datetime": "workspace:*",
+    "@karine/design-tokens": "workspace:*",
+    "@karine/logger": "workspace:*",
+    "@karine/recurrence": "workspace:*",
+    "@karine/types": "workspace:*",
+    "lodash": "^4.17.21",
+    "luxon": "^3.5.0"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.16",
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.2",
+    "vitest": "^4.1.6"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.cjs.json && tsc -p tsconfig.esm.json",
+    "prepare": "pnpm run build",
+    "lint": "cd ../.. && oxlint packages/task-logic",
+    "typecheck": "tsc --noEmit",
+    "test": "node ../../scripts/vitest-run.cjs"
+  }
+}

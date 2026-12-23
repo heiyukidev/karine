@@ -1,0 +1,38 @@
+{
+  "name": "@karine/root",
+  "private": true,
+  "packageManager": "pnpm@11.2.2",
+  "engines": {
+    "node": "24.18.0",
+    "pnpm": ">=11"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "build:backend": "pnpm turbo run build --filter=karine.back...",
+    "start:backend": "pnpm --filter karine.back start",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck && tsc --noEmit -p apps/mobile",
+    "clean": "turbo run clean",
+    "oxlint": "oxlint apps packages",
+    "vitest": "vitest",
+    "vitest:run": "vitest run"
+  },
+  "devDependencies": {
+    "@clerk/testing": "^1.14.9",
+    "@playwright/test": "^1.59.1",
+    "@types/lodash": "^4.17.24",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "dependency-cruiser": "^18.2.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.5.2",
+    "lodash": "^4.18.1",
+    "oxfmt": "^0.48.0",
+    "oxlint": "^1.63.0",
+    "turbo": "^2",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.6",
+    "vue": "^3.5.33"
+  }
+}

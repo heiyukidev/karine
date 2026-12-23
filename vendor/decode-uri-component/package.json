@@ -1,0 +1,8 @@
+{
+  "name": "decode-uri-component",
+  "version": "0.5.1-cjs.1",
+  "description": "CommonJS build of decode-uri-component 0.5.1's linear-time decoder, with 0.2.x's '+' to space, for query-string 7.",
+  "private": true,
+  "license": "MIT",
+  "main": "index.js"
+}

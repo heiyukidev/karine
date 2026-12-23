@@ -1,0 +1,9 @@
+.vscode
+dist
+node_modules
+.env
+tmp
+
+local
+.env.local
+.convex/

@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist/esm",
+    "declaration": false,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "noEmit": false
+  },
+  "include": ["*.ts", "lib/**/*.ts"],
+  "exclude": ["*.test.ts", "tests/**", "vitest.config.ts"]
+}

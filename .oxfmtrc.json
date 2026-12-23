@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "semi": false,
+  "trailingComma": "all",
+  "singleQuote": true,
+  "arrowParens": "always",
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    "node_modules",
+    "**/node_modules",
+    "dist",
+    "**/dist",
+    "build",
+    "**/build",
+    "coverage",
+    "**/.turbo",
+    "**/.expo",
+    ".next",
+    "**/.next",
+    "pnpm-lock.yaml",
+    "**/pnpm-lock.yaml",
+    "*.min.js",
+    "**/android",
+    "**/ios",
+    "**/convex/_generated"
+  ]
+}

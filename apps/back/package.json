@@ -1,0 +1,57 @@
+{
+  "name": "karine.back",
+  "version": "0.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "engines": {
+    "node": "24.18.0"
+  },
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "concurrently \"tsc -w\" \"nodemon dist/index.js\"",
+    "build": "tsc",
+    "test": "node ../../scripts/vitest-run.cjs",
+    "lint": "cd ../.. && oxlint apps/back/src"
+  },
+  "devDependencies": {
+    "@types/body-parser": "^1.19.6",
+    "@types/cookie-parser": "^1.4.9",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.21",
+    "@types/json-schema": "^7.0.15",
+    "@types/node": "^24.0.0",
+    "@types/uuid": "^10.0.0",
+    "concurrently": "^6.0.0",
+    "nodemon": "^2.0.7",
+    "typescript": "~5.9.2",
+    "vite": "^6.0.0",
+    "vitest": "^4.0.18"
+  },
+  "dependencies": {
+    "@clerk/backend": "^3.0.1",
+    "@clerk/express": "^2.0.1",
+    "@karine/logger": "workspace:*",
+    "@karine/recurrence": "workspace:*",
+    "@karine/task-logic": "workspace:*",
+    "@karine/types": "workspace:*",
+    "@types/lodash": "^4.14.168",
+    "@types/luxon": "^3.4.2",
+    "@upstash/qstash": "^2.7.22",
+    "axios": "^1.21.0",
+    "body-parser": "^1.20.9",
+    "convex": "^1.32.0",
+    "cookie-parser": "^1.4.5",
+    "cors": "^2.8.5",
+    "cron": "^3.1.7",
+    "dotenv": "^16.6.1",
+    "effect": "^4.1.2",
+    "express": "^4.17.1",
+    "form-data": "^4.0.2",
+    "json5": "^2.2.3",
+    "lodash": "^4.17.21",
+    "luxon": "^3.5.0",
+    "posthog-node": "^5.53.0",
+    "uuid": "^11.1.1",
+    "zod": "^4.6.7"
+  }
+}

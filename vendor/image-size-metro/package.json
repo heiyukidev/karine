@@ -1,0 +1,11 @@
+{
+  "name": "image-size",
+  "version": "2.0.4-metro.1",
+  "description": "image-size 1.x call style (sync, file path or buffer) over the fixed image-size 2.x, for metro 0.83.",
+  "private": true,
+  "license": "MIT",
+  "main": "index.js",
+  "dependencies": {
+    "image-size-2": "npm:image-size@^2.0.4"
+  }
+}

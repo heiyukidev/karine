@@ -1,0 +1,49 @@
+{
+  "name": "@karine/recurrence",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": "24.18.0"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "default": "./dist/esm/index.js"
+    },
+    "./display": {
+      "source": "./display.ts",
+      "types": "./dist/display.d.ts",
+      "import": "./dist/esm/display.js",
+      "require": "./dist/cjs/display.js",
+      "default": "./dist/esm/display.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.cjs.json && tsc -p tsconfig.esm.json",
+    "prepare": "pnpm run build",
+    "test": "node ../../scripts/vitest-run.cjs",
+    "lint": "cd ../.. && oxlint packages/recurrence"
+  },
+  "dependencies": {
+    "@karine/datetime": "workspace:*",
+    "@karine/types": "workspace:*",
+    "lodash": "^4.17.21",
+    "luxon": "^3.5.0",
+    "rrule": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.14.168",
+    "@types/luxon": "^3.4.2",
+    "typescript": "~5.9.2",
+    "vitest": "^4.0.18"
+  }
+}
